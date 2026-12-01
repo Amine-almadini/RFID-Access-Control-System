@@ -70,5 +70,5 @@ export const imageRegistry = {
 export type ImageId = keyof typeof imageRegistry;
 
 export function getImageSrc(id: ImageId): string {
-  return `/IMG/${imageRegistry[id].file}`;
+  return `${import.meta.env.BASE_URL}IMG/${imageRegistry[id].file}`;
 }
