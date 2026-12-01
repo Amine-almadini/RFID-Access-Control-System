@@ -1,0 +1,429 @@
+/* ============================================================
+   SVG diagrams + functional chain
+   ============================================================ */
+
+.diagram-svg {
+  width: 100%;
+  height: auto;
+  min-width: 720px;
+  display: block;
+}
+
+.diagram-svg--pieuvre {
+  min-width: 680px;
+}
+
+.diagram-line {
+  stroke: var(--blue);
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.diagram-line--fp {
+  stroke: var(--blue);
+}
+
+.diagram-line--fc {
+  stroke: var(--muted);
+  stroke-dasharray: 6 5;
+  stroke-width: 1.5;
+}
+
+.diagram-line--muted {
+  stroke: #b9c6da;
+  stroke-width: 1.6;
+}
+
+/* ---------------- Pieuvre ---------------- */
+
+.diagram-center-box {
+  fill: var(--blue-dark);
+  stroke: var(--blue-dark);
+}
+
+.diagram-center-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+  color: #fff;
+  padding: 6px;
+}
+
+.diagram-center-content__ref {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #9dc0ff;
+}
+
+.diagram-center-content__title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.diagram-center-content__sub {
+  font-size: 10.5px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.35;
+}
+
+.diagram-pieuvre-node {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 5px 8px;
+  border-radius: 9px;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.diagram-pieuvre-node--fp {
+  background: var(--blue-light);
+  border: 1.5px solid var(--blue);
+}
+
+.diagram-pieuvre-node--fc {
+  background: var(--surface);
+  border: 1.5px dashed #9aa8bd;
+}
+
+.diagram-pieuvre-node__ref {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+}
+
+.diagram-pieuvre-node--fc .diagram-pieuvre-node__ref {
+  color: var(--muted);
+}
+
+.diagram-pieuvre-node__label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--blue-dark);
+}
+
+/* ---------------- FAST ---------------- */
+
+.diagram-axis-label {
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--blue);
+  letter-spacing: 0.04em;
+}
+
+.diagram-column-label {
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.diagram-main-box {
+  fill: var(--blue-dark);
+  stroke: var(--blue-dark);
+}
+
+.diagram-main-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  color: #fff;
+  padding: 6px;
+}
+
+.diagram-main-content__ref {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #9dc0ff;
+}
+
+.diagram-main-content__label {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.diagram-node {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.diagram-node__ref {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+  flex: none;
+}
+
+.diagram-node__label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--blue-dark);
+}
+
+.diagram-node--function {
+  background: var(--surface);
+  border: 1.5px solid var(--blue);
+}
+
+.diagram-node--solution {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-inline-start: 3px solid #b9c6da;
+}
+
+.diagram-node--solution .diagram-node__label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ---------------- SADT ---------------- */
+
+.diagram-category {
+  font-size: 10.5px;
+  font-weight: 800;
+  fill: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.diagram-sadt-box {
+  fill: var(--surface);
+  stroke: var(--blue-dark);
+  stroke-width: 2;
+}
+
+.diagram-sadt-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+  padding: 8px;
+}
+
+.diagram-sadt-content__ref {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--blue);
+}
+
+.diagram-sadt-content__label {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue-dark);
+  line-height: 1.35;
+}
+
+.diagram-node--input {
+  background: var(--blue-light);
+  border: 1.5px solid rgba(21, 94, 239, 0.45);
+}
+
+.diagram-node--control {
+  background: var(--warning-bg);
+  border: 1.5px solid rgba(230, 162, 60, 0.55);
+}
+
+.diagram-node--output {
+  background: var(--success-bg);
+  border: 1.5px solid rgba(22, 163, 106, 0.4);
+}
+
+.diagram-node--mechanism {
+  background: var(--neutral-bg);
+  border: 1.5px dashed #9aa8bd;
+}
+
+.diagram-node--input .diagram-node__label,
+.diagram-node--control .diagram-node__label,
+.diagram-node--output .diagram-node__label,
+.diagram-node--mechanism .diagram-node__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue-dark);
+}
+
+/* ---------------- Functional chain ---------------- */
+
+.chain {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.chain-row {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.chain-row__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+  line-height: 1.35;
+}
+
+.chain-row__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+  flex: none;
+  box-shadow: 0 0 0 4px rgba(21, 94, 239, 0.12);
+}
+
+.chain-row__dot--energy {
+  background: var(--warning);
+  box-shadow: 0 0 0 4px rgba(230, 162, 60, 0.16);
+}
+
+.chain-row__flow {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 0;
+}
+
+.chain-block {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 11px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.chain-block__icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--blue);
+  margin-block-end: 3px;
+}
+
+.chain-block__title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+}
+
+.chain-block__role {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 0.02em;
+}
+
+.chain-block__detail {
+  font-size: 0.71rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.chain-arrow {
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.chain-action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(22, 163, 106, 0.35);
+  background: var(--success-bg);
+}
+
+.chain-action__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid rgba(22, 163, 106, 0.3);
+  color: #0f7a4f;
+}
+
+.chain-action__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.chain-action__body h3 {
+  font-size: 0.9rem;
+  margin-block-end: 2px;
+}
+
+.chain-action__body p {
+  font-size: 0.78rem;
+  color: var(--text);
+}
+
+.chain-action__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chain-action__tags span {
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: #0f7a4f;
+  background: var(--surface);
+  border: 1px solid rgba(22, 163, 106, 0.3);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
